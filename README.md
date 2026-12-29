@@ -13,3 +13,4 @@ If the site is hosted elsewhere (for example Cloudflare), connect that host to t
 ## Contact form
 Uses FormSubmit (formsubmit.co). Submit the live form once, then click the activation link sent to info@blueprintinvestmentsolutions.com.
 Updated December 29
+Updated few seconds ago
